@@ -1,7 +1,2 @@
-python-telegram-bot==13.15
-requests
-python-dotenv
-Flask
-urllib3==1.26.18
-standard-imghdr
-setuptools
+python-telegram-bot==20.7
+Flask==2.3.3
